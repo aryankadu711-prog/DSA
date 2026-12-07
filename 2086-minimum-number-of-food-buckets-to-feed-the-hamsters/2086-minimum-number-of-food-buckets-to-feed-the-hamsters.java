@@ -1,27 +1,21 @@
 class Solution {
     public int minimumBuckets(String hamsters) {
-        StringBuilder sb = new StringBuilder(hamsters);
-        int count=0;
-        for(int i=0;i<hamsters.length();i++){
-            if(sb.charAt(i)=='H'){
-                if((i-1)>=0 && sb.charAt(i-1)=='F' ){
-                    continue;
-                }
-                else{
-                    count++;
-                    if((i+1)<sb.length() && sb.charAt(i+1)=='.' ){
-                        sb.setCharAt(i+1, 'F'); ;
-                    }
-                    else if((i-1)>=0 && sb.charAt(i-1)=='.' ){
-                        continue;
-                    }
-                    else{
-                        return -1;
-                    }
-                }
-                
+        char[]arr = hamsters.toCharArray();
+        int n=arr.length;
+        int cnt=0;
+        for(int i=0;i<n;i++){
+            if(arr[i] == 'H'){
+                if(i>0 && arr[i-1] == 'F')continue;
+
+                if(i<n-1 && arr[i+1] == '.'){
+                    arr[i+1] = 'F';
+                    cnt++;
+                }else if(i>0 && arr[i-1] == '.'){
+                    arr[i-1]='F';
+                    cnt++;
+                }else return -1;
             }
         }
-        return count;
+        return cnt;
     }
 }
