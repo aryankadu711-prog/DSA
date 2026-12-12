@@ -215,6 +215,7 @@ DSA/
 | [2333-minimum-sum-of-squared-difference](https://github.com/aryankadu711-prog/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/aryankadu711-prog/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aryankadu711-prog/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -267,6 +268,7 @@ DSA/
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aryankadu711-prog/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aryankadu711-prog/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/aryankadu711-prog/DSA/tree/master/3665-twisted-mirror-path-count) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/aryankadu711-prog/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/aryankadu711-prog/DSA/tree/master/3886-sum-of-sortable-integers) |
@@ -301,6 +303,7 @@ DSA/
 | [2089-find-target-indices-after-sorting-array](https://github.com/aryankadu711-prog/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aryankadu711-prog/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/aryankadu711-prog/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/aryankadu711-prog/DSA/tree/master/3886-sum-of-sortable-integers) |
 ## Heap (Priority Queue)
 |  |
@@ -328,6 +331,7 @@ DSA/
 | [2409-count-days-spent-together](https://github.com/aryankadu711-prog/DSA/tree/master/2409-count-days-spent-together) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryankadu711-prog/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/aryankadu711-prog/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/aryankadu711-prog/DSA/tree/master/3886-sum-of-sortable-integers) |
 ## Binary Indexed Tree
 |  |
