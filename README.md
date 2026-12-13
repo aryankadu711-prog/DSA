@@ -256,6 +256,7 @@ DSA/
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
 | [0119-pascals-triangle-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
 | [0377-combination-sum-iv](https://github.com/aryankadu711-prog/DSA/tree/master/0377-combination-sum-iv) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
@@ -285,6 +286,7 @@ DSA/
 | [0039-combination-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
+| [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
 ## Algorithm X
 |  |
