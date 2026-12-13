@@ -2,6 +2,7 @@ class Solution {
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<List<Integer>> ans = new ArrayList<>();
         List<Integer> nums = new ArrayList<>();
+        Arrays.sort(candidates);
         solve(candidates,0,target,ans,nums);
         return ans;
     }
@@ -11,13 +12,14 @@ class Solution {
             ans.add(new ArrayList<>(nums));
             return ;
         }
-        if(target < 0 || idx >= candidates.length){
-            return ;
-        }
-        nums.add(candidates[idx]);
-        solve(candidates,idx,target-candidates[idx],ans,nums);
-        nums.remove(nums.size()-1);
+        for(int i = idx; i < candidates.length; i++) {
 
-        solve(candidates,idx+1,target,ans,nums);
+            if(candidates[i] > target) {
+                break;
+            }
+            nums.add(candidates[i]);
+            solve(candidates, i, target - candidates[i], ans,nums);
+            nums.remove(nums.size() - 1);
+        }
     }
 }
