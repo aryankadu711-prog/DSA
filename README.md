@@ -175,6 +175,7 @@ DSA/
 |  |
 | ------- |
 | [0038-count-and-say](https://github.com/aryankadu711-prog/DSA/tree/master/0038-count-and-say) |
+| [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0678-valid-parenthesis-string](https://github.com/aryankadu711-prog/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -256,6 +257,7 @@ DSA/
 | [0039-combination-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
+| [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0119-pascals-triangle-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
@@ -288,6 +290,7 @@ DSA/
 | [0039-combination-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
+| [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
 ## Algorithm X
@@ -392,12 +395,14 @@ DSA/
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aryankadu711-prog/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryankadu711-prog/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aryankadu711-prog/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
