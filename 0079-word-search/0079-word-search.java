@@ -1,41 +1,50 @@
 class Solution {
-    int l, m, n;
-    int[][] directions = { { 0, 1 }, { 0, -1 }, { 1, 0 }, { -1, 0 } };
-    public boolean find(char[][] board,int i,int j,String word,int idx){
-    if(idx >= l)
-        return true;
-
-    if(i < 0 || i >= m || j < 0 || j >= n || board[i][j] != word.charAt(idx))
-        return false;
-
-    char temp = board[i][j];
-    board[i][j] = '$';
-
-    for(int[] dir : directions) {
-        int i_ = i + dir[0];
-        int j_ = j + dir[1];
-
-        if(find(board, i_, j_, word, idx+1))
-            return true;
-    }
-
-    board[i][j] = temp;
-    return false;
-   }
     public boolean exist(char[][] board, String word) {
-        m = board.length;
-        n = board[0].length;
-        l = word.length();
-        if (m * n < 1)
-            return false;
-
-        for(int i=0;i<m;i++){
-            for(int j=0;j<n;j++){
-                if(board[i][j]==word.charAt(0) && find(board, i, j, word, 0)){
+        int m = board.length;
+        int n = board[0].length;
+        
+        // Frequency pruning: if board doesn't have enough of some character, return false early
+        int[] freq = new int[128];
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                freq[board[i][j]]++;
+            }
+        }
+        for (char c : word.toCharArray()) {
+            freq[c]--;
+            if (freq[c] < 0) return false;
+        }
+        
+        // Optimization: reverse word if the last character is rarer than the first,
+        // to reduce branching factor at the start of DFS
+        if (freq[word.charAt(0)] > freq[word.charAt(word.length() - 1)]) {
+            word = new StringBuilder(word).reverse().toString();
+        }
+        
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                if (dfs(board, word, i, j, 0)) {
                     return true;
                 }
             }
         }
         return false;
+    }
+    
+    private boolean dfs(char[][] board, String word, int i, int j, int idx) {
+        if (idx == word.length()) return true;
+        if (i < 0 || i >= board.length || j < 0 || j >= board[0].length) return false;
+        if (board[i][j] != word.charAt(idx)) return false;
+        
+        char tmp = board[i][j];
+        board[i][j] = '#'; // mark as visited
+        
+        boolean found = dfs(board, word, i + 1, j, idx + 1)
+                     || dfs(board, word, i - 1, j, idx + 1)
+                     || dfs(board, word, i, j + 1, idx + 1)
+                     || dfs(board, word, i, j - 1, idx + 1);
+        
+        board[i][j] = tmp; // backtrack
+        return found;
     }
 }
