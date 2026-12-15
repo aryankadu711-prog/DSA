@@ -265,6 +265,7 @@ DSA/
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1992-find-all-groups-of-farmland](https://github.com/aryankadu711-prog/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryankadu711-prog/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aryankadu711-prog/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/aryankadu711-prog/DSA/tree/master/2256-minimum-average-difference) |
@@ -302,6 +303,7 @@ DSA/
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/aryankadu711-prog/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aryankadu711-prog/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search
 |  |
@@ -397,6 +399,7 @@ DSA/
 | ------- |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/aryankadu711-prog/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aryankadu711-prog/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Matrix
@@ -404,6 +407,7 @@ DSA/
 | ------- |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/aryankadu711-prog/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryankadu711-prog/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aryankadu711-prog/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/aryankadu711-prog/DSA/tree/master/3665-twisted-mirror-path-count) |
