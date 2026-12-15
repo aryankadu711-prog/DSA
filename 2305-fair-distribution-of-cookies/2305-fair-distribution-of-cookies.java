@@ -1,26 +1,38 @@
 class Solution {
-    int result = Integer.MAX_VALUE;
+    int ans = Integer.MAX_VALUE;
 
     public int distributeCookies(int[] cookies, int k) {
-        int children[] = new int[k];
-        solve(cookies, 0, k, children);
-        return result;
+        int[] sides = new int[k];
+
+        helper(cookies, sides, 0, k);
+        return ans;
     }
 
-    public void solve(int[] cookies, int idx, int k, int children[]) {
-        if (idx == cookies.length) {
-            int ans = 0;
+    public void helper(int[] nums, int[] sides, int index, int k) {
+        if (index == nums.length) {
+            int max = Integer.MIN_VALUE;
             for (int i = 0; i < k; i++) {
-                ans = Math.max(ans, children[i]);
+                max = Math.max(max, sides[i]);
             }
-            result = Math.min(ans, result);
+            ans = Math.min(ans, max);
             return;
         }
-        for (int j = 0; j < k; j++) {
-            children[j] += cookies[idx];
-            solve(cookies, idx + 1, k, children);
-            children[j]-=cookies[idx];
+
+        int cookie = nums[index];
+
+        for (int i = 0; i < k; i++) {
+
+            sides[i] += cookie;
+
+            helper(nums, sides, index + 1, k);
+
+            sides[i] -= cookie;
+
+            if (sides[i] == 0)
+                break;
+
         }
 
     }
+
 }
