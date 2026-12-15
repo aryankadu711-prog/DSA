@@ -176,6 +176,7 @@ DSA/
 | ------- |
 | [0038-count-and-say](https://github.com/aryankadu711-prog/DSA/tree/master/0038-count-and-say) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/aryankadu711-prog/DSA/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0678-valid-parenthesis-string](https://github.com/aryankadu711-prog/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -194,6 +195,7 @@ DSA/
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0131-palindrome-partitioning](https://github.com/aryankadu711-prog/DSA/tree/master/0131-palindrome-partitioning) |
 | [0377-combination-sum-iv](https://github.com/aryankadu711-prog/DSA/tree/master/0377-combination-sum-iv) |
 | [0678-valid-parenthesis-string](https://github.com/aryankadu711-prog/DSA/tree/master/0678-valid-parenthesis-string) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -294,6 +296,7 @@ DSA/
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/aryankadu711-prog/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
