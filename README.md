@@ -234,6 +234,7 @@ DSA/
 | ------- |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [2295-replace-elements-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/aryankadu711-prog/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aryankadu711-prog/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -262,6 +263,7 @@ DSA/
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
 | [0377-combination-sum-iv](https://github.com/aryankadu711-prog/DSA/tree/master/0377-combination-sum-iv) |
+| [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -294,6 +296,7 @@ DSA/
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
 ## Algorithm X
 |  |
 | ------- |
@@ -336,6 +339,7 @@ DSA/
 ## Bit Manipulation
 |  |
 | ------- |
+| [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/aryankadu711-prog/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aryankadu711-prog/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
