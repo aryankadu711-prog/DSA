@@ -201,6 +201,7 @@ DSA/
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryankadu711-prog/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryankadu711-prog/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryankadu711-prog/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/aryankadu711-prog/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/aryankadu711-prog/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -274,6 +275,7 @@ DSA/
 | [2089-find-target-indices-after-sorting-array](https://github.com/aryankadu711-prog/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/aryankadu711-prog/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aryankadu711-prog/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/aryankadu711-prog/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/aryankadu711-prog/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -300,6 +302,7 @@ DSA/
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
+| [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
 ## Algorithm X
 |  |
 | ------- |
@@ -343,6 +346,7 @@ DSA/
 |  |
 | ------- |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
+| [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/aryankadu711-prog/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aryankadu711-prog/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -468,4 +472,8 @@ DSA/
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
+## Bitmask
+|  |
+| ------- |
+| [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
 <!---LeetCode Topics End-->
