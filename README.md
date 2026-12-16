@@ -204,6 +204,7 @@ DSA/
 | [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryankadu711-prog/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/aryankadu711-prog/DSA/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aryankadu711-prog/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/aryankadu711-prog/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
 |  |
@@ -287,6 +288,7 @@ DSA/
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aryankadu711-prog/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/aryankadu711-prog/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aryankadu711-prog/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/aryankadu711-prog/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/aryankadu711-prog/DSA/tree/master/3886-sum-of-sortable-integers) |
