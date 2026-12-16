@@ -299,6 +299,7 @@ DSA/
 | [0039-combination-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
+| [0077-combinations](https://github.com/aryankadu711-prog/DSA/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/aryankadu711-prog/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
