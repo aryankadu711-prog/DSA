@@ -1,23 +1,20 @@
+import java.util.*;
+
 class Solution {
     public List<List<Integer>> combine(int n, int k) {
-        List<List<Integer>> res=new ArrayList<>();
-        List<Integer> curr= new ArrayList<>();
-        int nums[]= new int[n];
-        for(int i=0;i<n;i++){
-            nums[i]=i+1;
-        }
-        solve(nums,0,res,curr,k);
-        return res;
+        List<List<Integer>> result = new ArrayList<>();
+        backtrack(1, n, k, new ArrayList<>(), result);
+        return result;
     }
-    public void solve(int nums[],int idx,List<List<Integer>> res, List<Integer> curr,int k){
-        if(curr.size()==k){
-            res.add(new ArrayList<>(curr));
+    private void backtrack(int start, int n, int k, List<Integer> current, List<List<Integer>> result) {
+        if (current.size() == k) {
+            result.add(new ArrayList<>(current));
             return;
         }
-        for(int i=idx;i<nums.length;i++){
-            curr.add(nums[i]);
-            solve(nums,i+1,res,curr,k);
-            curr.remove(curr.size()-1);
+        for (int i = start; i <= n - (k - current.size()) + 1; i++) {
+            current.add(i);
+            backtrack(i + 1, n, k, current, result);
+            current.remove(current.size() - 1);
         }
     }
 }
