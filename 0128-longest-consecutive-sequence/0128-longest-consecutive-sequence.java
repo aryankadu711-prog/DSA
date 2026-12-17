@@ -6,9 +6,10 @@ class Solution {
         }
         int longest=0;
         for(int num:set){
-            int count=1;
-            int curr=num;
+            
             if(!set.contains(num-1)){
+                int count=1;
+                int curr=num;
                 while(set.contains(curr+1)){
                     count++;
                     curr++;
