@@ -195,6 +195,7 @@ DSA/
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0053-maximum-subarray) |
 | [0119-pascals-triangle-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0131-palindrome-partitioning](https://github.com/aryankadu711-prog/DSA/tree/master/0131-palindrome-partitioning) |
 | [0377-combination-sum-iv](https://github.com/aryankadu711-prog/DSA/tree/master/0377-combination-sum-iv) |
@@ -252,6 +253,7 @@ DSA/
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0053-maximum-subarray) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -266,6 +268,7 @@ DSA/
 | [0039-combination-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0119-pascals-triangle-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
