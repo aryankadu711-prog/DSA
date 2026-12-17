@@ -274,6 +274,7 @@ DSA/
 | [0053-maximum-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/aryankadu711-prog/DSA/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
+| [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0152-maximum-product-subarray) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
@@ -348,6 +349,7 @@ DSA/
 | [0015-3sum](https://github.com/aryankadu711-prog/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/aryankadu711-prog/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/aryankadu711-prog/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aryankadu711-prog/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -466,6 +468,7 @@ DSA/
 | [0015-3sum](https://github.com/aryankadu711-prog/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/aryankadu711-prog/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/aryankadu711-prog/DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/aryankadu711-prog/DSA/tree/master/0283-move-zeroes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3983-subsequence-after-one-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/3983-subsequence-after-one-replacement) |
