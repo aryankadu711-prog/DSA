@@ -288,6 +288,7 @@ DSA/
 | [0283-move-zeroes](https://github.com/aryankadu711-prog/DSA/tree/master/0283-move-zeroes) |
 | [0377-combination-sum-iv](https://github.com/aryankadu711-prog/DSA/tree/master/0377-combination-sum-iv) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
+| [0540-single-element-in-a-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0860-lemonade-change](https://github.com/aryankadu711-prog/DSA/tree/master/0860-lemonade-change) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -347,6 +348,7 @@ DSA/
 ## Binary Search
 |  |
 | ------- |
+| [0540-single-element-in-a-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aryankadu711-prog/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
