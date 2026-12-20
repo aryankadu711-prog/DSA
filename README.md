@@ -260,6 +260,7 @@ DSA/
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0053-maximum-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -286,6 +287,7 @@ DSA/
 | [0152-maximum-product-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0152-maximum-product-subarray) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
+| [0240-search-a-2d-matrix-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/aryankadu711-prog/DSA/tree/master/0283-move-zeroes) |
 | [0377-combination-sum-iv](https://github.com/aryankadu711-prog/DSA/tree/master/0377-combination-sum-iv) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
@@ -350,6 +352,7 @@ DSA/
 ## Binary Search
 |  |
 | ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -461,6 +464,7 @@ DSA/
 |  |
 | ------- |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
+| [0240-search-a-2d-matrix-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryankadu711-prog/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryankadu711-prog/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
