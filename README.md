@@ -293,6 +293,7 @@ DSA/
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0540-single-element-in-a-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0860-lemonade-change](https://github.com/aryankadu711-prog/DSA/tree/master/0860-lemonade-change) |
+| [0875-koko-eating-bananas](https://github.com/aryankadu711-prog/DSA/tree/master/0875-koko-eating-bananas) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -355,6 +356,7 @@ DSA/
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/aryankadu711-prog/DSA/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1901-find-a-peak-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/1901-find-a-peak-element-ii) |
