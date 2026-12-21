@@ -1,69 +1,52 @@
 class Solution {
-    Set<String> visited = new HashSet<>();
+    private static final int OFFSET = 999;
+
     public boolean possiblyEquals(String s1, String s2) {
-        visited.clear();
-        return dfs(s1, s2, 0, 0, 0);
+        boolean[][][] visited = new boolean[s1.length() + 1][s2.length() + 1][2 * OFFSET + 1];
+        return match(s1, s2, 0, 0, 0, visited);
     }
-    public boolean dfs(String s1, String s2, int i, int j, int diff) {
 
-        if (i == s1.length() && j == s2.length()) {
-            return diff == 0;
+    private boolean match(String first, String second, int i, int j, int difference,
+            boolean[][][] visited) {
+        if (i == first.length() && j == second.length()) {
+            return difference == 0;
         }
-        String key = i + "," + j + "," + diff;
-
-        if (visited.contains(key)) {
+        if (visited[i][j][difference + OFFSET]) {
             return false;
         }
-        if (i < s1.length() && Character.isDigit(s1.charAt(i))) {
-            int num = 0;
+        visited[i][j][difference + OFFSET] = true;
 
-            for (int k = i; k < s1.length() && k < i + 3; k++) {
-                if (!Character.isDigit(s1.charAt(k))) break;
-                num = num * 10 + (s1.charAt(k) - '0');
-
-                if (dfs(s1, s2, k + 1, j, diff + num)) {
+        if (difference <= 0 && i < first.length() && digit(first.charAt(i))) {
+            int count = 0;
+            for (int end = i; end < first.length() && digit(first.charAt(end)); end++) {
+                count = 10 * count + first.charAt(end) - '0';
+                if (match(first, second, end + 1, j, difference + count, visited)) {
                     return true;
                 }
             }
         }
-        if (j < s2.length() && Character.isDigit(s2.charAt(j))) {
-            int num = 0;
-
-            for (int k = j; k < s2.length() && k < j + 3; k++) {
-                if (!Character.isDigit(s2.charAt(k))) break;
-
-                num = num * 10 + (s2.charAt(k) - '0');
-
-                if (dfs(s1, s2, i, k + 1, diff - num)) {
+        if (difference >= 0 && j < second.length() && digit(second.charAt(j))) {
+            int count = 0;
+            for (int end = j; end < second.length() && digit(second.charAt(end)); end++) {
+                count = 10 * count + second.charAt(end) - '0';
+                if (match(first, second, i, end + 1, difference - count, visited)) {
                     return true;
                 }
             }
         }
 
-        if (diff < 0 && i < s1.length() &&
-            Character.isLetter(s1.charAt(i))) {
-
-            if (dfs(s1, s2, i + 1, j, diff + 1)) {
-                return true;
-            }
+        if (difference < 0 && i < first.length() && !digit(first.charAt(i))) {
+            return match(first, second, i + 1, j, difference + 1, visited);
         }
-        if (diff > 0 && j < s2.length() &&
-            Character.isLetter(s2.charAt(j))) {
-
-            if (dfs(s1, s2, i, j + 1, diff - 1)) {
-                return true;
-            }
+        if (difference > 0 && j < second.length() && !digit(second.charAt(j))) {
+            return match(first, second, i, j + 1, difference - 1, visited);
         }
-        if (diff == 0 && i < s1.length() && j < s2.length()
-            && Character.isLetter(s1.charAt(i))
-            && s1.charAt(i) == s2.charAt(j)) {
+        return difference == 0 && i < first.length() && j < second.length()
+                && !digit(first.charAt(i)) && first.charAt(i) == second.charAt(j)
+                && match(first, second, i + 1, j + 1, 0, visited);
+    }
 
-            if (dfs(s1, s2, i + 1, j + 1, 0)) {
-                return true;
-            }
-        }
-
-        visited.add(key);
-        return false;
+    private boolean digit(char value) {
+        return value >= '0' && value <= '9';
     }
 }
