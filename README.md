@@ -189,6 +189,7 @@ DSA/
 | [1844-replace-all-digits-with-characters](https://github.com/aryankadu711-prog/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryankadu711-prog/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryankadu711-prog/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/aryankadu711-prog/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/aryankadu711-prog/DSA/tree/master/2409-count-days-spent-together) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryankadu711-prog/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aryankadu711-prog/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -208,6 +209,7 @@ DSA/
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryankadu711-prog/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryankadu711-prog/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryankadu711-prog/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/aryankadu711-prog/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/aryankadu711-prog/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -253,6 +255,7 @@ DSA/
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
+| [2262-total-appeal-of-a-string](https://github.com/aryankadu711-prog/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/aryankadu711-prog/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/aryankadu711-prog/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
