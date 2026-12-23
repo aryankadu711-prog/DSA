@@ -5,10 +5,7 @@ class Solution {
         long result=0;
         for(int i=0;i<s.length();i++){
             int ch=s.charAt(i)-'a';
-            long left=i-arr[ch];
-            long right=s.length()-i;
-
-            result+=left*right;
+            result+=(long)(i-arr[ch])*(s.length()-i);
             arr[ch]=i;
         }
         return result;
