@@ -276,6 +276,7 @@ DSA/
 |  |
 | ------- |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryankadu711-prog/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryankadu711-prog/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Array
 |  |
@@ -304,6 +305,7 @@ DSA/
 | [0875-koko-eating-bananas](https://github.com/aryankadu711-prog/DSA/tree/master/0875-koko-eating-bananas) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryankadu711-prog/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/aryankadu711-prog/DSA/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1901-find-a-peak-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/1901-find-a-peak-element-ii) |
@@ -528,6 +530,7 @@ DSA/
 ## Prefix Sum
 |  |
 | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryankadu711-prog/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/aryankadu711-prog/DSA/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Simulation
