@@ -411,6 +411,7 @@ DSA/
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/aryankadu711-prog/DSA/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/aryankadu711-prog/DSA/tree/master/2409-count-days-spent-together) |
@@ -562,4 +563,8 @@ DSA/
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/aryankadu711-prog/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aryankadu711-prog/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
