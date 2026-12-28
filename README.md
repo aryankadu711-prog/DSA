@@ -176,6 +176,7 @@ DSA/
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryankadu711-prog/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0038-count-and-say](https://github.com/aryankadu711-prog/DSA/tree/master/0038-count-and-say) |
+| [0076-minimum-window-substring](https://github.com/aryankadu711-prog/DSA/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/aryankadu711-prog/DSA/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0301-remove-invalid-parentheses) |
@@ -252,6 +253,7 @@ DSA/
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryankadu711-prog/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0076-minimum-window-substring](https://github.com/aryankadu711-prog/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/aryankadu711-prog/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -277,6 +279,7 @@ DSA/
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/aryankadu711-prog/DSA/tree/master/0076-minimum-window-substring) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1004-max-consecutive-ones-iii) |
