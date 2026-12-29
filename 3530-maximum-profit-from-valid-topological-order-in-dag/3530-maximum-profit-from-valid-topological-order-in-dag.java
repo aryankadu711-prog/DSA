@@ -1,59 +1,46 @@
 class Solution {
-    private int[] memo = new int[1 << 22];
-
-    private int solve(int mask, int n, int[] indegree, int[][] adj, int[] score) {
-        if (mask == (1 << n) - 1)
-            return 0;
-
-        if (memo[mask] != -1)
-            return memo[mask];
-
-        int pos = Integer.bitCount(mask) + 1;
-        int best = 0;
-
-        for (int i = 0; i < n; i++) {
-            if ((mask & (1 << i)) != 0) 
-                continue;
-
-            if (indegree[i] != 0) 
-                continue;
-
-            int[] children = adj[i];
-
-            for (int child : children)
-                indegree[child]--;
-
-            best = Math.max(best, score[i] * pos + solve(mask | (1 << i), n, indegree, adj, score));
-
-            for (int child : children)
-                indegree[child]++;
-        }
-
-        return memo[mask] = best;
-    }
 
     public int maxProfit(int n, int[][] edges, int[] score) {
-        int[] outDeg = new int[n];
-        int[] indegree = new int[n];
 
-        for (int[] edge : edges) {
-            outDeg[edge[0]]++;
-            indegree[edge[1]]++;
+        List<Integer>[] lists = new ArrayList[n];
+        int[][] arr = new int[n][2];
+        
+        for (int i = 0; i < n; i++) {
+            lists[i] = new ArrayList<>();
+            arr[i][0] = score[i];
+            arr[i][1] = i;
         }
-
-        int[][] adj = new int[n][];
-        for (int i = 0; i < n; i++)
-            adj[i] = new int[outDeg[i]];
-
-        int[] fill = new int[n];
+        Arrays.sort(arr, (a, b) -> a[0] - b[0]);
+        int[] prvs = new int[n];
         for (int[] edge : edges) {
-            int u = edge[0];
-            int v = edge[1];
-            adj[u][fill[u]++] = v;
+            lists[edge[0]].add(edge[1]);
+            prvs[edge[1]] += 1 << edge[0];
         }
+        return dfs(lists, arr, prvs, 0, 0);
+    }
 
-        Arrays.fill(memo, -1);
+    HashMap<Integer, Integer> HM = new HashMap<>();
+    int res = 0;
 
-        return solve(0, n, indegree, adj, score);
+    public int dfs(List<Integer>[] lists, int[][] arr, int[] prvs, int h, int i) {
+        if (i == lists.length)
+            return 0;
+        if (HM.containsKey(h))
+            return HM.get(h);
+        boolean hasMin = false;
+        int res = 0;
+        for (int j = 0; j < arr.length; j++) {
+            if ((h & (1 << arr[j][1])) != 0)
+                continue;
+            if ((h | prvs[arr[j][1]]) == h) {
+                res = Math.max(dfs(lists, arr, prvs, h + (1 << arr[j][1]), i + 1) + arr[j][0] * (i + 1), res);
+                if (!hasMin)
+                    break;
+            } else {
+                hasMin = true;
+            }
+        }
+        HM.put(h, res);
+        return res;
     }
 }
