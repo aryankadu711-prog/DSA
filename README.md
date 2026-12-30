@@ -263,6 +263,7 @@ DSA/
 | [0424-longest-repeating-character-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0930-binary-subarrays-with-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aryankadu711-prog/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/aryankadu711-prog/DSA/tree/master/2262-total-appeal-of-a-string) |
@@ -290,6 +291,7 @@ DSA/
 | [0424-longest-repeating-character-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0930-binary-subarrays-with-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aryankadu711-prog/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryankadu711-prog/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/aryankadu711-prog/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -320,6 +322,7 @@ DSA/
 | [0875-koko-eating-bananas](https://github.com/aryankadu711-prog/DSA/tree/master/0875-koko-eating-bananas) |
 | [0930-binary-subarrays-with-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1254-number-of-closed-islands](https://github.com/aryankadu711-prog/DSA/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryankadu711-prog/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -436,6 +439,7 @@ DSA/
 | ------- |
 | [0319-bulb-switcher](https://github.com/aryankadu711-prog/DSA/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1201-ugly-number-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/aryankadu711-prog/DSA/tree/master/2409-count-days-spent-together) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/aryankadu711-prog/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -554,6 +558,7 @@ DSA/
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/aryankadu711-prog/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryankadu711-prog/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryankadu711-prog/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/aryankadu711-prog/DSA/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aryankadu711-prog/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
