@@ -189,6 +189,7 @@ DSA/
 | [1021-remove-outermost-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/aryankadu711-prog/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryankadu711-prog/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryankadu711-prog/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryankadu711-prog/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/aryankadu711-prog/DSA/tree/master/2262-total-appeal-of-a-string) |
@@ -260,6 +261,7 @@ DSA/
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/aryankadu711-prog/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/aryankadu711-prog/DSA/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -319,6 +321,7 @@ DSA/
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/aryankadu711-prog/DSA/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1901-find-a-peak-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryankadu711-prog/DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aryankadu711-prog/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aryankadu711-prog/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/aryankadu711-prog/DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -555,6 +558,7 @@ DSA/
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryankadu711-prog/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryankadu711-prog/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
