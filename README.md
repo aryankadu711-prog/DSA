@@ -306,6 +306,7 @@ DSA/
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/aryankadu711-prog/DSA/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/aryankadu711-prog/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -364,6 +365,7 @@ DSA/
 | [0040-combination-sum-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryankadu711-prog/DSA/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/aryankadu711-prog/DSA/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/aryankadu711-prog/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aryankadu711-prog/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/aryankadu711-prog/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/aryankadu711-prog/DSA/tree/master/0216-combination-sum-iii) |
@@ -426,6 +428,7 @@ DSA/
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/aryankadu711-prog/DSA/tree/master/0078-subsets) |
 | [0491-non-decreasing-subsequences](https://github.com/aryankadu711-prog/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/aryankadu711-prog/DSA/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [2305-fair-distribution-of-cookies](https://github.com/aryankadu711-prog/DSA/tree/master/2305-fair-distribution-of-cookies) |
