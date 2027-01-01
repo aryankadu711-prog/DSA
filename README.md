@@ -538,6 +538,7 @@ DSA/
 | [0075-sort-colors](https://github.com/aryankadu711-prog/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/aryankadu711-prog/DSA/tree/master/0283-move-zeroes) |
+| [0876-middle-of-the-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3983-subsequence-after-one-replacement](https://github.com/aryankadu711-prog/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Number Theory
@@ -612,4 +613,8 @@ DSA/
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aryankadu711-prog/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
