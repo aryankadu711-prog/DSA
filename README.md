@@ -283,6 +283,7 @@ DSA/
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/aryankadu711-prog/DSA/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/aryankadu711-prog/DSA/tree/master/0148-sort-list) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryankadu711-prog/DSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aryankadu711-prog/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -410,6 +411,7 @@ DSA/
 | [0018-4sum](https://github.com/aryankadu711-prog/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/aryankadu711-prog/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/aryankadu711-prog/DSA/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/aryankadu711-prog/DSA/tree/master/0229-majority-element-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aryankadu711-prog/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -545,6 +547,7 @@ DSA/
 | [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/aryankadu711-prog/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/aryankadu711-prog/DSA/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/aryankadu711-prog/DSA/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aryankadu711-prog/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/aryankadu711-prog/DSA/tree/master/0283-move-zeroes) |
@@ -630,6 +633,7 @@ DSA/
 | [0061-rotate-list](https://github.com/aryankadu711-prog/DSA/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/aryankadu711-prog/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/aryankadu711-prog/DSA/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/aryankadu711-prog/DSA/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aryankadu711-prog/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -642,4 +646,8 @@ DSA/
 | ------- |
 | [0143-reorder-list](https://github.com/aryankadu711-prog/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/aryankadu711-prog/DSA/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
