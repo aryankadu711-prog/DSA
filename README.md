@@ -225,6 +225,7 @@ DSA/
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/aryankadu711-prog/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryankadu711-prog/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -541,6 +542,7 @@ DSA/
 | [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/aryankadu711-prog/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aryankadu711-prog/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/aryankadu711-prog/DSA/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryankadu711-prog/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -622,9 +624,14 @@ DSA/
 | ------- |
 | [0141-linked-list-cycle](https://github.com/aryankadu711-prog/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aryankadu711-prog/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/aryankadu711-prog/DSA/tree/master/0141-linked-list-cycle) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
