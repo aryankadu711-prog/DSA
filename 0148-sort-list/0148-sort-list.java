@@ -10,28 +10,52 @@
  */
 class Solution {
     public ListNode sortList(ListNode head) {
-        if (head==null||head.next==null)return head;
-        ListNode temp=head;
-        int len=0;
+        if(head == null || head.next == null){
+            return head;
+        }
 
-        while(temp!=null){
-            temp=temp.next;
-            len++;
+        ListNode slow = head;
+        ListNode fast = head;
+        ListNode prev = null;
+
+        while(fast != null && fast.next != null){
+
+            prev = slow;
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        temp=head;
-        int arr[]= new int[len];
-        for(int i=0;i<len;i++){
-            arr[i]=temp.val;
-            temp=temp.next;
+
+        prev.next = null;
+        ListNode left = head;
+        ListNode right = slow;
+
+        left = sortList(left);
+        right = sortList(right);
+
+        return merge(left, right);
+    }
+
+    public ListNode merge(ListNode l1, ListNode l2){
+
+        ListNode dummy = new ListNode(-1);
+        ListNode curr = dummy;
+
+        while(l1 != null && l2 != null ){
+
+            if(l1.val <= l2.val){
+                curr.next = l1;
+                l1 = l1.next;
+                curr = curr.next;
+            }
+            else{
+                curr.next = l2;
+                l2 = l2.next;
+                curr = curr.next;
+            }           
         }
-        Arrays.sort(arr);
-        ListNode dummy=new ListNode(0);
-        ListNode curr=dummy;
-        for(int i=0;i<arr.length;i++){
-            ListNode temp1=new ListNode(arr[i]);
-            curr.next=temp1;
-            curr=curr.next;
-        }
+
+        curr.next = (l1 != null) ? l1 : l2;
+
         return dummy.next;
     }
 }
