@@ -225,6 +225,7 @@ DSA/
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/aryankadu711-prog/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/aryankadu711-prog/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/aryankadu711-prog/DSA/tree/master/0856-score-of-parentheses) |
@@ -542,6 +543,7 @@ DSA/
 | [0075-sort-colors](https://github.com/aryankadu711-prog/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aryankadu711-prog/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/aryankadu711-prog/DSA/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/aryankadu711-prog/DSA/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aryankadu711-prog/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/aryankadu711-prog/DSA/tree/master/0283-move-zeroes) |
@@ -625,6 +627,7 @@ DSA/
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/aryankadu711-prog/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/aryankadu711-prog/DSA/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/aryankadu711-prog/DSA/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aryankadu711-prog/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -635,5 +638,6 @@ DSA/
 ## Recursion
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/aryankadu711-prog/DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/aryankadu711-prog/DSA/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
